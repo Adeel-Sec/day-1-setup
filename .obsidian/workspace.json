@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "day-1-setup.md",
+                "file": "01 - Linux & Networking/day-1-setup.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,22 +22,6 @@
               },
               "icon": "lucide-file",
               "title": "day-1-setup"
-            }
-          }
-        ]
-      },
-      {
-        "id": "b27ca15f8b2c5f65",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "3bcbbb2e75abce38",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
             }
           }
         ]
@@ -118,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "day-1-setup.md",
+                "file": "01 - Linux & Networking/day-1-setup.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -137,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "day-1-setup.md",
+                "file": "01 - Linux & Networking/day-1-setup.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -180,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "day-1-setup.md",
+                "file": "01 - Linux & Networking/day-1-setup.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -209,7 +193,11 @@
   },
   "active": "7096a91ab65b82e4",
   "lastOpenFiles": [
+    "04 - Coding & Scripts",
+    "03 - Labs & CTFs",
+    "01 - Linux & Networking",
+    "02 - Tools & Cheatsheets",
     "Welcome.md",
-    "day-1-setup.md"
+    "01 - Linux & Networking/day-1-setup.md"
   ]
 }
